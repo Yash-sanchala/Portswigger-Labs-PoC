@@ -78,16 +78,6 @@ The query parameter is reflected inside the src attribute of an <img> tag create
 
 3. Client-Side Sanitization: If raw HTML strings must be processed, sanitize them using DOMPurify before writing to the document.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Safe DOM Element Creation in JavaScript
-const img = document.createElement('img');
-const params = new URLSearchParams(window.location.search);
-img.src = '/resources/images/tracker.gif?searchTerms=' + encodeURIComponent(params.get('search') || '');
-document.body.appendChild(img);
-```
-
 ---
 
 > Original Document: [Lab_05_DOM_XSS_document_write_Sink.docx](./Lab_05_DOM_XSS_document_write_Sink.docx)

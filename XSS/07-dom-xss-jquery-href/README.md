@@ -72,18 +72,6 @@ Modern browsers support pseudo-protocol URIs such as javascript:. When an anchor
 
 3. Set Cookie Security Flags: Always set HttpOnly and SameSite=Lax/Strict on cookies.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure URL Protocol Validation in JavaScript
-function setSafeReturnPath(url) {
-    const cleanUrl = new URL(url, window.location.origin);
-    if (cleanUrl.protocol === 'http:' || cleanUrl.protocol === 'https:') {
-        document.getElementById('backLink').setAttribute('href', cleanUrl.pathname);
-    }
-}
-```
-
 ---
 
 > Original Document: [Lab_07_DOM_XSS_jQuery_href_Sink.docx](./Lab_07_DOM_XSS_jQuery_href_Sink.docx)

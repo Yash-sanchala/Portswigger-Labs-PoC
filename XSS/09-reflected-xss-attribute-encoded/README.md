@@ -72,14 +72,6 @@ By entering yash" onmouseover="alert(1) into the search field, the server constr
 
 3. Modern Templating Systems: Utilize frameworks that differentiate between HTML body context and HTML attribute context when encoding.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure Contextual Attribute Encoding in Java
-String safeAttr = Encode.forHtmlAttribute(request.getParameter("search"));
-out.println("<input type='text' name='search' value='" + safeAttr + "'>");
-```
-
 ---
 
 > Original Document: [Lab_09_Reflected_XSS_Attribute_Angle_Brackets_Encoded.docx](./Lab_09_Reflected_XSS_Attribute_Angle_Brackets_Encoded.docx)

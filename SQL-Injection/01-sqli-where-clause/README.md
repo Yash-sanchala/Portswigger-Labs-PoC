@@ -60,16 +60,6 @@ By injecting the input sequence ' OR 1=1--, the application's SQL query becomes:
 
 3. Principle of Least Privilege: Restrict the permissions of the database user account used by the web application so that it only possesses access to required tables and actions, preventing broad table exfiltration.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure Implementation using Java JDBC Prepared Statement
-String query = "SELECT * FROM products WHERE category = ? AND released = 1";
-PreparedStatement pstmt = connection.prepareStatement(query);
-pstmt.setString(1, userCategory);
-ResultSet results = pstmt.executeQuery();
-```
-
 ---
 
 > Original Document: [Lab_01_SQLi_WHERE_Clause_Hidden_Data.docx](./Lab_01_SQLi_WHERE_Clause_Hidden_Data.docx)

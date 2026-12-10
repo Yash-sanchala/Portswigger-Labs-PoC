@@ -60,14 +60,6 @@ Because <script> elements are blocked by HTML5 innerHTML parsing rules, an attac
 
 3. Enforce Content Security Policy: Deploy CSP policies that forbid unsafe inline handlers (e.g. script-src 'self' without 'unsafe-inline').
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Safe Text Rendering in JavaScript
-const params = new URLSearchParams(window.location.search);
-document.getElementById('searchMessage').textContent = params.get('search') || '';
-```
-
 ---
 
 > Original Document: [Lab_06_DOM_XSS_innerHTML_Sink.docx](./Lab_06_DOM_XSS_innerHTML_Sink.docx)

@@ -90,19 +90,6 @@ An attacker can host an exploit page on PortSwigger Exploit Server that delivers
 
 3. Validate Hash Format: Enforce regex validation on location.hash (e.g. /^#[a-zA-Z0-9_-]+$/) before attempting DOM operations.
 
-**Reference Remediation Code Implementation:**
-
-```javascript
-// Secure Hashchange Implementation
-window.addEventListener('hashchange', function() {
-    const targetId = location.hash.replace(/^#/, '');
-    if (/^[a-zA-Z0-9_-]+$/.test(targetId)) {
-        const el = document.getElementById(targetId);
-        if (el) el.scrollIntoView();
-    }
-});
-```
-
 ---
 
 > Original Document: [Lab_08_DOM_XSS_jQuery_Selector_hashchange.docx](./Lab_08_DOM_XSS_jQuery_Selector_hashchange.docx)

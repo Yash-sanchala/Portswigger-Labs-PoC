@@ -66,22 +66,6 @@ By supplying the value administrator'-- into the username field, the SQL query i
 
 3. Account Lockout and Rate Limiting: Implement account lockout policies, rate limiting, and multi-factor authentication (MFA) to prevent automated credential testing.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure Authentication Workflow in Java
-String sql = "SELECT password_hash FROM users WHERE username = ?";
-PreparedStatement stmt = conn.prepareStatement(sql);
-stmt.setString(1, username);
-ResultSet rs = stmt.executeQuery();
-if (rs.next()) {
-    String storedHash = rs.getString("password_hash");
-    if (BCrypt.checkpw(password, storedHash)) {
-        // Grant authenticated session
-    }
-}
-```
-
 ---
 
 > Original Document: [Lab_02_SQLi_Login_Bypass.docx](./Lab_02_SQLi_Login_Bypass.docx)

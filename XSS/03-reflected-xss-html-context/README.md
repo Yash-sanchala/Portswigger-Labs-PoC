@@ -90,14 +90,6 @@ Submitting an HTML script tag payload (<script>alert('YASH')</script>) causes th
 
 3. Content Security Policy (CSP): Deploy a strict CSP header (e.g., Content-Security-Policy: default-src 'self'; script-src 'self') that disables inline script execution and restricts unauthorized script evaluation.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure Implementation in Java using OWASP Java Encoder
-String safeSearch = Encode.forHtml(request.getParameter("search"));
-out.println("<h1>Search results for: " + safeSearch + "</h1>");
-```
-
 ---
 
 > Original Document: [Lab_03_Reflected_XSS_HTML_Context.docx](./Lab_03_Reflected_XSS_HTML_Context.docx)

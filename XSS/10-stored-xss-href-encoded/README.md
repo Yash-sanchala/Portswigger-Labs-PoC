@@ -60,16 +60,6 @@ Because the application allows any protocol string to be stored in the href attr
 
 3. Apply rel="noopener noreferrer": Ensure external links do not have access to window.opener.
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure URL Protocol Whitelist in Java
-URI uri = new URI(inputWebsite);
-if (!"http".equalsIgnoreCase(uri.getScheme()) && !"https".equalsIgnoreCase(uri.getScheme())) {
-    throw new IllegalArgumentException("Invalid URL scheme");
-}
-```
-
 ---
 
 > Original Document: [Lab_10_Stored_XSS_Anchor_href_Double_Quotes_Encoded.docx](./Lab_10_Stored_XSS_Anchor_href_Double_Quotes_Encoded.docx)

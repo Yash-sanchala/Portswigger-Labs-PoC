@@ -66,16 +66,6 @@ By supplying the string '-alert(1)-' as the search parameter, the server constru
 
 3. Unicode Escaping / JSON Serialization: If dynamic data must be passed to JavaScript, use secure JSON serializers or Unicode escaping (e.g., encoding ' as \u0027).
 
-**Reference Remediation Code Implementation:**
-
-```java
-// Secure Data Transfer using Data Attributes
-// Server-side (HTML template):
-<div id="searchData" data-search="<?= htmlspecialchars($searchTerms, ENT_QUOTES, 'UTF-8') ?>"></div>
-// Client-side (JavaScript):
-const search = document.getElementById('searchData').dataset.search;
-```
-
 ---
 
 > Original Document: [Lab_11_Reflected_XSS_JS_String_Angle_Brackets_Encoded.docx](./Lab_11_Reflected_XSS_JS_String_Angle_Brackets_Encoded.docx)

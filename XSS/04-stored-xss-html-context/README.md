@@ -84,13 +84,6 @@ By entering <script>alert('YASH')</script> into the comment body alongside dummy
 
 3. Implement Cookie Protection: Set the HttpOnly flag on session cookies to prevent stored scripts from stealing authentication tokens.
 
-**Reference Remediation Code Implementation:**
-
-```php
-// Secure Output Encoding in PHP
-echo htmlspecialchars($comment['text'], ENT_QUOTES | ENT_HTML5, 'UTF-8');
-```
-
 ---
 
 > Original Document: [Lab_04_Stored_XSS_HTML_Context.docx](./Lab_04_Stored_XSS_HTML_Context.docx)
